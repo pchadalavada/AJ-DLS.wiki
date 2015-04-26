@@ -17,6 +17,7 @@ Link: [SASS Guide](http://sass-lang.com/guide)
 We heavily utilize SASS variables, partials, and mixins to make the DLS more maintainable. SASS allows for the reuse of values within CSS and can use basic math, operations, and functions. By keeping our markup [DRY](http://en.wikipedia.org/wiki/Don%27t_repeat_yourself) we can essentially change the whole look and feel of a project by simply updating a few values in the [`_base.scss`](https://github.com/capitalJT/AJ-DLS/blob/master/scss/_base.scss) file, saving ourselves a lot of time and sanity. 
 
 Our goal is to adopt [SMACSS](https://smacss.com/book/categorizing) to help improve our workflows and keep our code organized.
+
 ---
 
 ###JavaScript###
